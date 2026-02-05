@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tauri App</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+  <body>
+    <iframe id="wa-webview" src="https://web.whatsapp.com" frameborder="0"></iframe>
+    <button id="settings-btn">⚙️</button>
+    <div id="settings-menu">
+      <div class="menu-title">Theme</div>
+      <button class="theme-select" data-theme="light">Light mode</button>
+      <button class="theme-select" data-theme="dark">Dark mode</button>
+      <button class="theme-select" data-theme="transparent">Transparent mode</button>
+    </div>
+    <script type="module" src="/src/theme.js"></script>
+  </body>
+</html>

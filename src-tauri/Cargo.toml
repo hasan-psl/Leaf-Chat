@@ -1,0 +1,28 @@
+[package]
+name = "leaf-chat"
+version = "0.1.0"
+description = "A simple implementation of RUST based WhatsApp Web app client"
+authors = ["hasan-psl"]
+edition = "2021"
+
+[lib]
+name = "leaf_chat_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "unstable"] }
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri-plugin-notification = "2.3.3"
+gtk = "0.18"
+webkit2gtk = "2.0.1"
+webkit2gtk-sys = "2.0"
+glib = "0.18"
+os_info = "3.14.0"
+libhandy = "0.11.1"
+image = "0.25.9"
+

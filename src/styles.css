@@ -1,0 +1,192 @@
+html, body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body.theme-light {
+  background: #fff !important;
+  color: #222 !important;
+}
+body.theme-dark {
+  background: #23272f !important;
+  color: #f4f4f4 !important;
+}
+body.theme-transparent {
+  background: rgba(32, 32, 32, 0.3) !important;
+  color: #fff !important;
+  backdrop-filter: blur(6px);
+}
+
+#wa-webview {
+  width: 100vw;
+  height: 100vh;
+  border: none;
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+#settings-btn {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 1;
+  background: rgba(240,240,240,0.96);
+  border: none;
+  border-radius: 4px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 21px;
+  transition: background 0.18s;
+}
+#settings-btn:hover {
+  background: #e6e6e6;
+}
+
+#settings-menu {
+  position: absolute;
+  top: 48px;
+  left: 16px;
+  z-index: 2;
+  background: #fff;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.13);
+  padding: 16px;
+  min-width: 180px;
+  display: none;
+}
+body.theme-dark #settings-menu {
+  background: #23272f;
+  color: #f4f4f4;
+  border: 1.5px solid #888;
+}
+body.theme-transparent #settings-menu {
+  background: rgba(54,54,54,0.8);
+  color: #fff;
+  border: 1.5px solid #666;
+  backdrop-filter: blur(5px);
+}
+
+.theme-select {
+  margin: 3px 2px;
+  border-radius: 4px;
+  border: none;
+  background: #eaeaea;
+  color: #263;
+  padding: 6px 13px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-right: 5px;
+  transition: background 0.14s;
+}
+.theme-select:hover {
+  background: #bfe0ff;
+}
+body.theme-dark .theme-select {
+  background: #344;
+  color: #d9e0ec;
+}
+body.theme-dark .theme-select:hover {
+  background: #225;
+}
+body.theme-transparent .theme-select {
+  background: rgba(111,140,155,0.18);
+  color: #e4fffb;
+  backdrop-filter: blur(1.5px);
+}
+body.theme-transparent .theme-select:hover {
+  background: rgba(20,70,60,0.35);
+}
+
+.logo.vite:hover {
+  filter: drop-shadow(0 0 2em #747bff);
+}
+
+.logo.typescript:hover {
+  filter: drop-shadow(0 0 2em #2d79c7);
+}
+:root {
+  font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+
+  color: #0f0f0f;
+  background-color: #f6f6f6;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+
+a:hover {
+  color: #535bf2;
+}
+
+h1 {
+  text-align: center;
+}
+
+input,
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  color: #0f0f0f;
+  background-color: #ffffff;
+  transition: border-color 0.25s;
+  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.2);
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: #396cd8;
+}
+button:active {
+  border-color: #396cd8;
+  background-color: #e8e8e8;
+}
+
+input,
+button {
+  outline: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #f6f6f6;
+    background-color: #2f2f2f;
+  }
+
+  a:hover {
+    color: #24c8db;
+  }
+
+  input,
+  button {
+    color: #ffffff;
+    background-color: #0f0f0f98;
+  }
+  button:active {
+    background-color: #0f0f0f69;
+  }
+}
